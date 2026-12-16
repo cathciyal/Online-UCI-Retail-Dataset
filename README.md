@@ -64,10 +64,6 @@ About 10 DAX measures, including Total Revenue, Orders, Customers, Units Sold (n
 2. **Products**: top products by revenue and units
 3. **Customers**: repeat customers, guest vs known customers
 
-<!-- Add screenshots here -->
-![Sales Overview](images/page1_overview.png)
-![Products](images/page2_products.png)
-![Customers](images/page3_customers.png)
 
 ---
 
