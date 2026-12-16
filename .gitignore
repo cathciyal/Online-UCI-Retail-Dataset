@@ -1,0 +1,6 @@
+pgdata/
+data/*.csv
+data/*.xlsx
+venv/
+.venv/
+__pycache__/
